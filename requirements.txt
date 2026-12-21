@@ -1,0 +1,10 @@
+# Reported Python dependencies for the dissertation environment.
+# Versions were not recorded in this documentation package.
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+xgboost
+shap
+matplotlib
+seaborn
